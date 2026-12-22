@@ -7,11 +7,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Cafu1107/Rebornix/releases/latest"><img src="https://img.shields.io/github/v/release/Cafu1107/Rebornix?style=for-the-badge&color=7C5CFF&label=Release" alt="Release"></a>
+  <a href="https://github.com/Cafu1107/Rebornix/releases/latest"><img src="https://img.shields.io/github/v/release/Cafu1107/Rebornix?style=for-the-badge&color=E8793F&label=Release" alt="Release"></a>
   <a href="https://github.com/Cafu1107/Rebornix/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Cafu1107/Rebornix/ci.yml?branch=main&style=for-the-badge&label=Tests" alt="Tests"></a>
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-5AA9FF?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 | 11">
-  <img src="https://img.shields.io/badge/Install-not%20needed-3DDC97?style=for-the-badge" alt="No install needed">
-  <img src="https://img.shields.io/badge/Languages-EN%20%7C%20TR%20%7C%20DE-FF5C7A?style=for-the-badge" alt="English, Turkish, German">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3F3A36?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 | 11">
+  <img src="https://img.shields.io/badge/Install-not%20needed-3F3A36?style=for-the-badge" alt="No install needed">
+  <img src="https://img.shields.io/badge/Languages-EN%20%7C%20TR%20%7C%20DE-3F3A36?style=for-the-badge" alt="English, Turkish, German">
 </p>
 
 <h3 align="center">About to reinstall Windows? Run Rebornix first.</h3>
@@ -23,13 +23,13 @@
 
 <br>
 
-## 🟣 What do I do now? (3 steps)
+## 🟠 What do I do now? (3 steps)
 
-> **In short:** download **one file**, `Rebornix.exe`, with the purple button below. There's nothing to install; the file you download *is* the app.
+> **In short:** download **one file**, `Rebornix.exe`, with the orange button below. There's nothing to install; the file you download *is* the app.
 
 <p align="center">
   <a href="https://github.com/Cafu1107/Rebornix/releases/latest/download/Rebornix.exe">
-    <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%20DOWNLOAD%20Rebornix.exe%20%20(~64%20MB)-7C5CFF?style=for-the-badge" alt="Download Rebornix.exe" height="54">
+    <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%20DOWNLOAD%20Rebornix.exe%20%20(~64%20MB)-E8793F?style=for-the-badge" alt="Download Rebornix.exe" height="54">
   </a>
 </p>
 
@@ -60,7 +60,7 @@ Windows may ask two things when you run it. Both are normal:
 2. **"Do you want to allow this app to make changes to your device?"**: click **Yes**.
    <sub>Administrator rights are needed to read drivers and Wi-Fi settings.</sub>
 
-On first launch, a short animated **welcome screen** introduces Rebornix. You can switch the language (English, Türkçe, Deutsch) right there in the top-right corner. The last slide gives you two choices:
+On first launch, a short **welcome screen** introduces Rebornix. You can switch the language (English, Türkçe, Deutsch) right there in the top-right corner. The last slide gives you two choices:
 - **Get started**: jump into the app.
 - **How does it work?**: opens a **step-by-step guide** to what to do before and after reinstalling. You can open it again any time with the **"How does it work?"** button on the Home page. 🎉
 

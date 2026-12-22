@@ -657,8 +657,8 @@ Sign in to your browser, activate your licenses and copy your personal files bac
 Already reinstalled → Restore
 Just want to install apps → Quick Install</value></data>
   <data name="Onb_P7_Tip" xml:space="preserve"><value></value></data>
-  <data name="Nav_SectionBefore" xml:space="preserve"><value>BEFORE FORMAT</value></data>
-  <data name="Nav_SectionAfter" xml:space="preserve"><value>AFTER FORMAT</value></data>
+  <data name="Nav_SectionBefore" xml:space="preserve"><value>BEFORE REINSTALL</value></data>
+  <data name="Nav_SectionAfter" xml:space="preserve"><value>AFTER REINSTALL</value></data>
   <data name="Nav_SectionTools" xml:space="preserve"><value>TOOLS</value></data>
   <data name="Nav_SectionApp" xml:space="preserve"><value>APP</value></data>
   <data name="Home_BackupCta" xml:space="preserve"><value>Start backup</value></data>
