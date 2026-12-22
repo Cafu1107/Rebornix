@@ -11,7 +11,7 @@
             <DockPanel Margin="0,0,0,22">
                 <Button DockPanel.Dock="Right" Command="{Binding ShowGuideCommand}" VerticalAlignment="Center" Padding="16,10">
                     <StackPanel Orientation="Horizontal">
-                        <TextBlock Text="&#xE897;" Style="{StaticResource Icon}" Foreground="{StaticResource AccentHoverBrush}" Margin="0,0,8,0" />
+                        <TextBlock Text="&#xE897;" Style="{StaticResource Icon}" FontSize="14" Margin="0,0,8,0" />
                         <TextBlock Text="{h:Loc Home_Guide}" />
                     </StackPanel>
                 </Button>
@@ -25,56 +25,64 @@
                 <TextBlock Text="{h:Loc Dry_Banner}" Style="{StaticResource Body}" />
             </Border>
 
-            <!-- Üç mod kartı -->
-            <UniformGrid Columns="3">
-                <Button Style="{StaticResource ModeCardButton}" Command="{Binding GoBackupCommand}" Margin="0,0,10,0">
-                    <StackPanel>
-                        <Border Width="52" Height="52" CornerRadius="15" Background="{StaticResource AccentGradient}" HorizontalAlignment="Left">
-                            <TextBlock Text="&#xE74E;" Style="{StaticResource Icon}" FontSize="24" HorizontalAlignment="Center" Foreground="White" />
-                        </Border>
-                        <TextBlock Text="{h:Loc Home_BackupTitle}" Style="{StaticResource H2}" Margin="0,16,0,6" />
+            <!-- İki aşama: formattan önce → formattan sonra -->
+            <Border Style="{StaticResource Card}" Padding="0">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Margin="24,22,24,24">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="01" Style="{StaticResource Eyebrow}" Foreground="{StaticResource AccentBrush}" FontWeight="SemiBold" />
+                            <TextBlock Text="{h:Loc Nav_SectionBefore}" Style="{StaticResource Eyebrow}" Margin="10,0,0,0" />
+                        </StackPanel>
+                        <TextBlock Text="{h:Loc Home_BackupTitle}" Style="{StaticResource H2}" Margin="0,12,0,6" />
                         <TextBlock Text="{h:Loc Home_BackupDesc}" Style="{StaticResource Dim}" />
-                        <Border Style="{StaticResource Badge}" Margin="0,14,0,0" Background="#2660A5FA" BorderBrush="#4460A5FA">
+                        <Button Style="{StaticResource AccentButton}" Command="{Binding GoBackupCommand}" HorizontalAlignment="Left" Margin="0,18,0,0">
                             <StackPanel Orientation="Horizontal">
-                                <Ellipse Width="6" Height="6" Fill="#FF60A5FA" Margin="0,0,7,0" VerticalAlignment="Center" />
-                                <TextBlock Text="{h:Loc Home_BackupBadge}" Style="{StaticResource BadgeText}" Foreground="{StaticResource ChipBlueFg}" />
+                                <TextBlock Text="{h:Loc Home_BackupCta}" />
+                                <TextBlock Text="&#xE72A;" Style="{StaticResource Icon}" FontSize="12" Foreground="{StaticResource AccentFgBrush}" Margin="10,1,0,0" />
                             </StackPanel>
-                        </Border>
+                        </Button>
                     </StackPanel>
-                </Button>
-                <Button Style="{StaticResource ModeCardButton}" Command="{Binding GoRestoreCommand}" Margin="5,0,5,0">
-                    <StackPanel>
-                        <Border Width="52" Height="52" CornerRadius="15" Background="{StaticResource AccentGradient}" HorizontalAlignment="Left">
-                            <TextBlock Text="&#xE777;" Style="{StaticResource Icon}" FontSize="24" HorizontalAlignment="Center" Foreground="White" />
-                        </Border>
-                        <TextBlock Text="{h:Loc Home_RestoreTitle}" Style="{StaticResource H2}" Margin="0,16,0,6" />
-                        <TextBlock Text="{h:Loc Home_RestoreDesc}" Style="{StaticResource Dim}" />
-                        <Border Style="{StaticResource Badge}" Margin="0,14,0,0" Background="#2634D399" BorderBrush="#4434D399">
-                            <StackPanel Orientation="Horizontal">
-                                <Ellipse Width="6" Height="6" Fill="#FF34D399" Margin="0,0,7,0" VerticalAlignment="Center" />
-                                <TextBlock Text="{h:Loc Home_RestoreBadge}" Style="{StaticResource BadgeText}" Foreground="{StaticResource ChipGreenFg}" />
-                            </StackPanel>
-                        </Border>
-                    </StackPanel>
-                </Button>
-                <Button Style="{StaticResource ModeCardButton}" Command="{Binding GoCatalogCommand}" Margin="10,0,0,0">
-                    <StackPanel>
-                        <Border Width="52" Height="52" CornerRadius="15" Background="{StaticResource AccentGradient}" HorizontalAlignment="Left">
-                            <TextBlock Text="&#xE71D;" Style="{StaticResource Icon}" FontSize="24" HorizontalAlignment="Center" Foreground="White" />
-                        </Border>
-                        <TextBlock Text="{h:Loc Home_CatalogTitle}" Style="{StaticResource H2}" Margin="0,16,0,6" />
-                        <TextBlock Text="{h:Loc Home_CatalogDesc}" Style="{StaticResource Dim}" />
-                        <Border Style="{StaticResource Badge}" Margin="0,14,0,0" Background="#26F472B6" BorderBrush="#44F472B6">
-                            <StackPanel Orientation="Horizontal">
-                                <Ellipse Width="6" Height="6" Fill="#FFF472B6" Margin="0,0,7,0" VerticalAlignment="Center" />
-                                <TextBlock Text="{h:Loc Home_CatalogBadge}" Style="{StaticResource BadgeText}" Foreground="{StaticResource ChipPinkFg}" />
-                            </StackPanel>
-                        </Border>
-                    </StackPanel>
-                </Button>
-            </UniformGrid>
 
-            <Grid Margin="0,20,0,0">
+                    <!-- Ayraç: format anı -->
+                    <Grid Grid.Column="1" Width="1" Background="{StaticResource BorderBrush}" />
+
+                    <StackPanel Grid.Column="2" Margin="24,22,24,24">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="02" Style="{StaticResource Eyebrow}" Foreground="{StaticResource AccentBrush}" FontWeight="SemiBold" />
+                            <TextBlock Text="{h:Loc Nav_SectionAfter}" Style="{StaticResource Eyebrow}" Margin="10,0,0,0" />
+                        </StackPanel>
+                        <TextBlock Text="{h:Loc Home_RestoreTitle}" Style="{StaticResource H2}" Margin="0,12,0,6" />
+                        <TextBlock Text="{h:Loc Home_RestoreDesc}" Style="{StaticResource Dim}" />
+                        <Button Command="{Binding GoRestoreCommand}" HorizontalAlignment="Left" Margin="0,18,0,0">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="{h:Loc Home_RestoreCta}" />
+                                <TextBlock Text="&#xE72A;" Style="{StaticResource Icon}" FontSize="12" Margin="10,1,0,0" />
+                            </StackPanel>
+                        </Button>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <TextBlock Text="{h:Loc Home_StepNote}" Style="{StaticResource Caption}" Margin="2,10,0,0" />
+
+            <!-- Temiz kurulum: uygulama kataloğu -->
+            <Button Style="{StaticResource ModeCardButton}" Command="{Binding GoCatalogCommand}" Margin="0,18,0,0">
+                <DockPanel>
+                    <TextBlock DockPanel.Dock="Right" Text="&#xE76C;" Style="{StaticResource Icon}" FontSize="12" Foreground="{StaticResource TextDimBrush}" />
+                    <TextBlock DockPanel.Dock="Left" Text="&#xE71D;" Style="{StaticResource Icon}" FontSize="18" Foreground="{StaticResource AccentBrush}" Margin="0,0,16,0" />
+                    <StackPanel>
+                        <TextBlock Text="{h:Loc Home_CatalogTitle}" Style="{StaticResource H3}" />
+                        <TextBlock Text="{h:Loc Home_CatalogDesc}" Style="{StaticResource Dim}" Margin="0,2,0,0" />
+                    </StackPanel>
+                </DockPanel>
+            </Button>
+
+            <Grid Margin="0,18,0,0">
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="2*" />
                     <ColumnDefinition Width="*" />
@@ -107,7 +115,7 @@
                             <TextBlock Text="{h:Loc Home_Environment}" Style="{StaticResource H3}" VerticalAlignment="Center" />
                         </DockPanel>
                         <StackPanel Orientation="Horizontal" Margin="0,12,0,0">
-                            <Ellipse Width="9" Height="9" Margin="0,0,10,0">
+                            <Ellipse Width="7" Height="7" Margin="0,0,10,0" VerticalAlignment="Center">
                                 <Ellipse.Style>
                                     <Style TargetType="Ellipse">
                                         <Setter Property="Fill" Value="{StaticResource DangerBrush}" />
@@ -122,7 +130,7 @@
                             <TextBlock Text="{Binding AdminStatus}" Style="{StaticResource Body}" />
                         </StackPanel>
                         <StackPanel Orientation="Horizontal" Margin="0,8,0,0">
-                            <Ellipse Width="9" Height="9" Margin="0,0,10,0">
+                            <Ellipse Width="7" Height="7" Margin="0,0,10,0" VerticalAlignment="Center">
                                 <Ellipse.Style>
                                     <Style TargetType="Ellipse">
                                         <Setter Property="Fill" Value="{StaticResource WarningBrush}" />
@@ -137,7 +145,7 @@
                             <TextBlock Text="{Binding WingetStatus}" Style="{StaticResource Body}" />
                         </StackPanel>
                         <StackPanel Orientation="Horizontal" Margin="0,8,0,0">
-                            <Ellipse Width="9" Height="9" Margin="0,0,10,0">
+                            <Ellipse Width="7" Height="7" Margin="0,0,10,0" VerticalAlignment="Center">
                                 <Ellipse.Style>
                                     <Style TargetType="Ellipse">
                                         <Setter Property="Fill" Value="{StaticResource WarningBrush}" />

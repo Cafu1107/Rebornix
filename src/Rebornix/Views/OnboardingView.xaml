@@ -6,11 +6,11 @@
              xmlns:h="clr-namespace:Rebornix.Helpers"
              xmlns:vm="clr-namespace:Rebornix.ViewModels"
              mc:Ignorable="d" d:DataContext="{d:DesignInstance vm:OnboardingViewModel}">
-    <Grid Background="#E00A0C12">
+    <Grid Background="#B3000000">
         <Border MaxWidth="900" MaxHeight="640" Margin="36,20" VerticalAlignment="Center" Background="{StaticResource SurfaceBrush}"
-                BorderBrush="{StaticResource BorderBrush}" BorderThickness="1" CornerRadius="20">
+                BorderBrush="{StaticResource BorderBrush}" BorderThickness="1" CornerRadius="10">
             <Border.Effect>
-                <DropShadowEffect BlurRadius="40" ShadowDepth="6" Opacity="0.55" Color="Black" />
+                <DropShadowEffect BlurRadius="24" ShadowDepth="4" Opacity="0.35" Color="Black" />
             </Border.Effect>
             <Grid>
                 <Grid.RowDefinitions>
@@ -37,19 +37,17 @@
                                     <RowDefinition Height="Auto" />
                                     <RowDefinition Height="*" />
                                 </Grid.RowDefinitions>
-                                <!-- Renkli başlık şeridi -->
-                                <Border Background="{StaticResource AccentGradient}" CornerRadius="19,19,0,0" Padding="30,24,70,24">
-                                    <StackPanel Orientation="Horizontal">
-                                        <Border Width="60" Height="60" CornerRadius="18" Background="#33FFFFFF" VerticalAlignment="Center">
-                                            <TextBlock Text="{Binding Glyph}" Style="{StaticResource Icon}" FontSize="28" Foreground="White" HorizontalAlignment="Center" />
+                                <!-- Başlık: simge + bölüm etiketi + başlık -->
+                                <Border Padding="30,26,70,6">
+                                    <DockPanel>
+                                        <Border DockPanel.Dock="Left" Width="44" Height="44" CornerRadius="8" Background="{StaticResource AccentSoftBrush}" VerticalAlignment="Top">
+                                            <TextBlock Text="{Binding Glyph}" Style="{StaticResource Icon}" FontSize="20" Foreground="{StaticResource AccentBrush}" HorizontalAlignment="Center" />
                                         </Border>
-                                        <StackPanel Margin="18,0,0,0" VerticalAlignment="Center">
-                                            <Border Style="{StaticResource Badge}" Background="#33FFFFFF">
-                                                <TextBlock Text="{Binding Badge}" Style="{StaticResource BadgeText}" Foreground="White" />
-                                            </Border>
-                                            <TextBlock Text="{Binding Title}" FontSize="25" FontWeight="Bold" Foreground="White" Margin="0,6,0,0" TextWrapping="Wrap" />
+                                        <StackPanel Margin="16,0,0,0" VerticalAlignment="Center">
+                                            <TextBlock Text="{Binding Badge}" Style="{StaticResource Eyebrow}" />
+                                            <TextBlock Text="{Binding Title}" FontFamily="{StaticResource HeadFont}" FontSize="23" FontWeight="SemiBold" Foreground="{StaticResource TextBrush}" Margin="0,4,0,0" TextWrapping="Wrap" />
                                         </StackPanel>
-                                    </StackPanel>
+                                    </DockPanel>
                                 </Border>
                                 <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Padding="30,20,30,8">
                                     <StackPanel>
@@ -57,17 +55,15 @@
                                         <ItemsControl ItemsSource="{Binding Steps}" AlternationCount="100" Margin="0,14,0,0">
                                             <ItemsControl.ItemTemplate>
                                                 <DataTemplate>
-                                                    <Grid Margin="0,5">
+                                                    <Grid Margin="0,6">
                                                         <Grid.ColumnDefinitions>
                                                             <ColumnDefinition Width="Auto" />
                                                             <ColumnDefinition Width="*" />
                                                         </Grid.ColumnDefinitions>
-                                                        <Border Width="26" Height="26" CornerRadius="13" Background="{StaticResource AccentSoftBrush}" VerticalAlignment="Top">
-                                                            <TextBlock Text="{Binding (ItemsControl.AlternationIndex), RelativeSource={RelativeSource AncestorType=ContentPresenter}, Converter={StaticResource PlusOne}}"
-                                                                       FontSize="12.5" FontWeight="Bold" Foreground="{StaticResource AccentHoverBrush}"
-                                                                       HorizontalAlignment="Center" VerticalAlignment="Center" />
-                                                        </Border>
-                                                        <TextBlock Grid.Column="1" Text="{Binding}" Style="{StaticResource Body}" FontSize="14" Margin="12,3,0,0" />
+                                                        <TextBlock Text="{Binding (ItemsControl.AlternationIndex), RelativeSource={RelativeSource AncestorType=ContentPresenter}, Converter={StaticResource PlusOne}, StringFormat=00}"
+                                                                   Style="{StaticResource Eyebrow}" FontSize="12" FontWeight="SemiBold" Foreground="{StaticResource AccentBrush}"
+                                                                   VerticalAlignment="Top" Margin="0,4,0,0" Width="22" />
+                                                        <TextBlock Grid.Column="1" Text="{Binding}" Style="{StaticResource Body}" FontSize="14" Margin="10,1,0,0" />
                                                     </Grid>
                                                 </DataTemplate>
                                             </ItemsControl.ItemTemplate>
@@ -86,7 +82,7 @@
                 </ContentControl>
 
                 <!-- Kapat -->
-                <Button Style="{StaticResource IconButton}" Content="&#xE711;" Foreground="White" FontSize="15" Command="{Binding CloseCommand}"
+                <Button Style="{StaticResource IconButton}" Content="&#xE711;" FontSize="13" Command="{Binding CloseCommand}" AutomationProperties.Name="{h:Loc Onb_Close}"
                         HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,16,18,0" ToolTip="{h:Loc Onb_Close}" />
 
                 <!-- Alt çubuk -->
@@ -117,10 +113,10 @@
                                 <ItemsControl.ItemTemplate>
                                     <DataTemplate>
                                         <Button Command="{Binding DataContext.GoToCommand, RelativeSource={RelativeSource AncestorType=UserControl}}" CommandParameter="{Binding}"
-                                                Cursor="Hand" Margin="0,0,7,0" ToolTip="{Binding Title}">
+                                                Cursor="Hand" Margin="0,0,5,0" ToolTip="{Binding Title}">
                                             <Button.Template>
                                                 <ControlTemplate TargetType="Button">
-                                                    <Border x:Name="Dot" Width="9" Height="9" CornerRadius="5" Background="{StaticResource Surface3Brush}" />
+                                                    <Border Background="Transparent" Padding="0,8"><Border x:Name="Dot" Width="18" Height="3" CornerRadius="1.5" Background="{StaticResource Surface3Brush}" /></Border>
                                                     <ControlTemplate.Triggers>
                                                         <DataTrigger Value="True">
                                                             <DataTrigger.Binding>
@@ -129,8 +125,7 @@
                                                                     <Binding Path="DataContext.Current" RelativeSource="{RelativeSource AncestorType=UserControl}" />
                                                                 </MultiBinding>
                                                             </DataTrigger.Binding>
-                                                            <Setter TargetName="Dot" Property="Width" Value="26" />
-                                                            <Setter TargetName="Dot" Property="Background" Value="{StaticResource AccentBrush}" />
+                                                                                                                        <Setter TargetName="Dot" Property="Background" Value="{StaticResource AccentBrush}" />
                                                         </DataTrigger>
                                                     </ControlTemplate.Triggers>
                                                 </ControlTemplate>
@@ -149,7 +144,7 @@
                             Visibility="{Binding IsLast, Converter={StaticResource BoolToVis}}">
                     <Button Command="{Binding StartCommand}" CommandParameter="backup" Style="{StaticResource AccentButton}" Margin="0,0,10,0" Padding="18,10">
                         <StackPanel Orientation="Horizontal">
-                            <TextBlock Text="&#xE74E;" Style="{StaticResource Icon}" Foreground="White" Margin="0,0,8,0" />
+                            <TextBlock Text="&#xE74E;" Style="{StaticResource Icon}" Foreground="{StaticResource AccentFgBrush}" Margin="0,0,8,0" />
                             <TextBlock Text="{h:Loc Onb_StartBackup}" />
                         </StackPanel>
                     </Button>
