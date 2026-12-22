@@ -16,12 +16,12 @@
                 <Setter.Value>
                     <ControlTemplate TargetType="CheckBox">
                         <Border x:Name="Bd" Background="{StaticResource SurfaceBrush}" BorderBrush="{StaticResource BorderBrush}" BorderThickness="1.5"
-                                CornerRadius="14" Padding="16,14">
+                                CornerRadius="8" Padding="16,14">
                             <Grid>
                                 <ContentPresenter />
-                                <Border x:Name="Box" Width="20" Height="20" CornerRadius="6" BorderThickness="1.5" BorderBrush="{StaticResource TextDimBrush}"
+                                <Border x:Name="Box" Width="18" Height="18" CornerRadius="4" BorderThickness="1.5" BorderBrush="{StaticResource TextDimBrush}"
                                         HorizontalAlignment="Right" VerticalAlignment="Top">
-                                    <Path x:Name="Mark" Data="M 4,10 L 8,13.5 L 15,6" Stroke="White" StrokeThickness="2.2" StrokeEndLineCap="Round"
+                                    <Path x:Name="Mark" Data="M 3.5,9 L 7,12.5 L 13.5,5.5" Stroke="{StaticResource AccentFgBrush}" StrokeThickness="2" StrokeEndLineCap="Round"
                                           StrokeStartLineCap="Round" StrokeLineJoin="Round" Visibility="Collapsed" />
                                 </Border>
                             </Grid>
@@ -59,7 +59,7 @@
         <DockPanel>
             <Button DockPanel.Dock="Right" Style="{StaticResource AccentButton}" Command="{Binding InstallCommand}" Padding="22,11" VerticalAlignment="Center">
                 <StackPanel Orientation="Horizontal">
-                    <TextBlock Text="&#xE896;" Style="{StaticResource Icon}" Foreground="White" Margin="0,0,10,0" />
+                    <TextBlock Text="&#xE896;" Style="{StaticResource Icon}" Foreground="{StaticResource AccentFgBrush}" Margin="0,0,10,0" />
                     <TextBlock Text="{h:Loc Catalog_Install}" />
                 </StackPanel>
             </Button>
@@ -115,12 +115,12 @@
                 </ItemsControl.ItemsPanel>
                 <ItemsControl.ItemTemplate>
                     <DataTemplate>
-                        <CheckBox Style="{StaticResource CardCheck}" IsChecked="{Binding IsSelected}" Width="262" Height="150" Margin="0,0,12,12"
+                        <CheckBox Style="{StaticResource CardCheck}" IsChecked="{Binding IsSelected}" Width="262" Height="132" Margin="0,0,12,12"
                                   IsEnabled="{Binding IsInstalled, Converter={StaticResource InvBool}}" ToolTip="{Binding Id}">
                             <DockPanel>
                                 <StackPanel DockPanel.Dock="Top" Orientation="Horizontal">
-                                    <Border Width="38" Height="38" CornerRadius="10" Background="{StaticResource AccentGradient}">
-                                        <TextBlock Text="{Binding Initial}" FontSize="17" FontWeight="Bold" Foreground="White" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                    <Border Width="36" Height="36" CornerRadius="6" Background="{StaticResource Surface3Brush}">
+                                        <TextBlock Text="{Binding Initial}" FontFamily="{StaticResource HeadFont}" FontSize="16" FontWeight="SemiBold" Foreground="{StaticResource TextDimBrush}" HorizontalAlignment="Center" VerticalAlignment="Center" />
                                     </Border>
                                     <StackPanel Margin="12,0,26,0" VerticalAlignment="Center" MaxWidth="170">
                                         <TextBlock Text="{Binding Name}" FontWeight="SemiBold" FontSize="14" TextTrimming="CharacterEllipsis" />

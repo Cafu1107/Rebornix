@@ -11,7 +11,7 @@
             <DockPanel>
                 <Button DockPanel.Dock="Right" Style="{StaticResource AccentButton}" Command="{Binding StartBackupCommand}" Padding="22,11" VerticalAlignment="Center">
                     <StackPanel Orientation="Horizontal">
-                        <TextBlock Text="&#xE74E;" Style="{StaticResource Icon}" Foreground="White" Margin="0,0,10,0" />
+                        <TextBlock Text="&#xE74E;" Style="{StaticResource Icon}" Foreground="{StaticResource AccentFgBrush}" Margin="0,0,10,0" />
                         <TextBlock Text="{h:Loc Backup_Start}" />
                     </StackPanel>
                 </Button>

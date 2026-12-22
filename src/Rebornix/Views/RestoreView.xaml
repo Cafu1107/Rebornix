@@ -51,7 +51,7 @@
             <DockPanel>
                 <Button DockPanel.Dock="Right" Style="{StaticResource AccentButton}" Command="{Binding RunAllCommand}" Padding="22,11" VerticalAlignment="Center">
                     <StackPanel Orientation="Horizontal">
-                        <TextBlock Text="&#xE768;" Style="{StaticResource Icon}" Foreground="White" Margin="0,0,10,0" />
+                        <TextBlock Text="&#xE768;" Style="{StaticResource Icon}" Foreground="{StaticResource AccentFgBrush}" Margin="0,0,10,0" />
                         <TextBlock Text="{h:Loc Restore_RunAll}" />
                     </StackPanel>
                 </Button>

@@ -5,9 +5,9 @@
         WindowStyle="None" AllowsTransparency="True" Background="Transparent" ResizeMode="NoResize"
         SizeToContent="Height" Width="460" WindowStartupLocation="CenterOwner" ShowInTaskbar="False"
         FontFamily="{StaticResource UiFont}">
-    <Border Margin="16" Background="{StaticResource SurfaceBrush}" BorderBrush="{StaticResource BorderBrush}" BorderThickness="1" CornerRadius="16">
+    <Border Margin="16" Background="{StaticResource SurfaceBrush}" BorderBrush="{StaticResource BorderBrush}" BorderThickness="1" CornerRadius="10">
         <Border.Effect>
-            <DropShadowEffect BlurRadius="24" ShadowDepth="4" Opacity="0.5" Color="Black" />
+            <DropShadowEffect BlurRadius="20" ShadowDepth="3" Opacity="0.35" Color="Black" />
         </Border.Effect>
         <StackPanel Margin="24">
             <TextBlock x:Name="TitleText" Style="{StaticResource H2}" MouseLeftButtonDown="OnDrag" />

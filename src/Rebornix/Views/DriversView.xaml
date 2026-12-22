@@ -24,7 +24,7 @@
                     <Button Content="{h:Loc Drivers_OnlyCritical}" Command="{Binding SelectOnlyCriticalCommand}" Margin="0,0,8,0" />
                     <Button Command="{Binding LoadCommand}" Style="{StaticResource AccentButton}">
                         <StackPanel Orientation="Horizontal">
-                            <TextBlock Text="&#xE72C;" Style="{StaticResource Icon}" Foreground="White" FontSize="13" Margin="0,0,8,0" />
+                            <TextBlock Text="&#xE72C;" Style="{StaticResource Icon}" Foreground="{StaticResource AccentFgBrush}" FontSize="13" Margin="0,0,8,0" />
                             <TextBlock Text="{h:Loc Drivers_LoadList}" />
                         </StackPanel>
                     </Button>

@@ -17,8 +17,8 @@
                     <ComboBox DockPanel.Dock="Right" Width="200" VerticalAlignment="Center" Margin="16,0,0,0"
                               ItemsSource="{Binding Appearance.Languages}" SelectedItem="{Binding Appearance.SelectedLanguage}" DisplayMemberPath="Name" />
                     <StackPanel Orientation="Horizontal">
-                        <Border Width="40" Height="40" CornerRadius="12" Background="{StaticResource AccentGradient}" VerticalAlignment="Top" Margin="0,0,14,0">
-                            <TextBlock Text="&#xE774;" Style="{StaticResource Icon}" Foreground="White" HorizontalAlignment="Center" />
+                        <Border Width="36" Height="36" CornerRadius="8" Background="{StaticResource AccentSoftBrush}" VerticalAlignment="Top" Margin="0,0,14,0">
+                            <TextBlock Text="&#xE774;" Style="{StaticResource Icon}" Foreground="{StaticResource AccentBrush}" HorizontalAlignment="Center" />
                         </Border>
                         <StackPanel VerticalAlignment="Center">
                             <TextBlock Text="{h:Loc Settings_LanguageTitle}" Style="{StaticResource H3}" />
@@ -31,8 +31,8 @@
             <Border Style="{StaticResource Card}" Margin="0,12,0,0">
                 <StackPanel>
                     <StackPanel Orientation="Horizontal">
-                        <Border Width="40" Height="40" CornerRadius="12" Background="{StaticResource AccentGradient}" VerticalAlignment="Top" Margin="0,0,14,0">
-                            <TextBlock Text="&#xE790;" Style="{StaticResource Icon}" Foreground="White" HorizontalAlignment="Center" />
+                        <Border Width="36" Height="36" CornerRadius="8" Background="{StaticResource AccentSoftBrush}" VerticalAlignment="Top" Margin="0,0,14,0">
+                            <TextBlock Text="&#xE790;" Style="{StaticResource Icon}" Foreground="{StaticResource AccentBrush}" HorizontalAlignment="Center" />
                         </Border>
                         <StackPanel VerticalAlignment="Center">
                             <TextBlock Text="{h:Loc Settings_ThemeTitle}" Style="{StaticResource H3}" />
@@ -58,10 +58,10 @@
                                     </RadioButton.IsChecked>
                                     <RadioButton.Template>
                                         <ControlTemplate TargetType="RadioButton">
-                                            <Border x:Name="Bd" CornerRadius="14" Padding="16,14" Background="{StaticResource Surface2Brush}"
+                                            <Border x:Name="Bd" CornerRadius="8" Padding="16,14" Background="{StaticResource Surface2Brush}"
                                                     BorderBrush="{StaticResource BorderBrush}" BorderThickness="1.5">
                                                 <StackPanel Orientation="Horizontal">
-                                                    <Border x:Name="Tile" Width="34" Height="34" CornerRadius="10" Background="{StaticResource Surface3Brush}">
+                                                    <Border x:Name="Tile" Width="32" Height="32" CornerRadius="6" Background="{StaticResource Surface3Brush}">
                                                         <TextBlock x:Name="Glyph" Text="{Binding Glyph}" Style="{StaticResource Icon}" FontSize="16" HorizontalAlignment="Center"
                                                                    Foreground="{StaticResource TextDimBrush}" />
                                                     </Border>
@@ -75,8 +75,8 @@
                                                 </Trigger>
                                                 <Trigger Property="IsChecked" Value="True">
                                                     <Setter TargetName="Bd" Property="BorderBrush" Value="{StaticResource AccentBrush}" />
-                                                    <Setter TargetName="Tile" Property="Background" Value="{StaticResource AccentGradient}" />
-                                                    <Setter TargetName="Glyph" Property="Foreground" Value="White" />
+                                                    <Setter TargetName="Tile" Property="Background" Value="{StaticResource AccentSoftBrush}" />
+                                                    <Setter TargetName="Glyph" Property="Foreground" Value="{StaticResource AccentBrush}" />
                                                 </Trigger>
                                             </ControlTemplate.Triggers>
                                         </ControlTemplate>
