@@ -1,0 +1,13 @@
+version: 2
+updates:
+  - package-ecosystem: nuget
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      test:
+        patterns: ['xunit*', 'Microsoft.NET.Test.Sdk']
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

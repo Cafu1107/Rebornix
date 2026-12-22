@@ -275,7 +275,7 @@ Wi-Fi encryption: AES-256-GCM, PBKDF2-HMAC-SHA256 (600,000 rounds), random salt 
 <details>
 <summary><b>🛠️ For developers</b></summary>
 
-C# 12 · .NET 8 · WPF · MVVM ([CommunityToolkit.Mvvm](https://github.com/CommunityToolkit/dotnet)).
+C# 14 · .NET 10 · WPF · MVVM ([CommunityToolkit.Mvvm](https://github.com/CommunityToolkit/dotnet)).
 
 ```bash
 dotnet build

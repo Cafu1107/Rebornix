@@ -1,6 +1,6 @@
 # Rebornix
 
-Portable Windows tool (C# 12, .NET 8, WPF, MVVM via CommunityToolkit.Mvvm): back up before a Windows reinstall, restore afterwards, bulk-install apps via winget.
+Portable Windows tool (C# 14, .NET 10, WPF, MVVM via CommunityToolkit.Mvvm): back up before a Windows reinstall, restore afterwards, bulk-install apps via winget.
 
 ## Layout
 
