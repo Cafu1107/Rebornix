@@ -202,11 +202,9 @@ Do you still want to remove it from the backup?</value></data>
   <data name="Home_AdminMissing" xml:space="preserve"><value>NO administrator rights — driver and Wi-Fi features won&apos;t work</value></data>
   <data name="Home_AdminMissingShort" xml:space="preserve"><value>Not admin</value></data>
   <data name="Home_AdminOk" xml:space="preserve"><value>Running with administrator rights</value></data>
-  <data name="Home_BackupBadge" xml:space="preserve"><value>BEFORE reinstall</value></data>
   <data name="Home_BackupDesc" xml:space="preserve"><value>Save drivers, Wi-Fi passwords, your app list, game saves and Windows settings to a second drive.</value></data>
   <data name="Home_BackupTitle" xml:space="preserve"><value>Back up</value></data>
   <data name="Home_BrowserNote" xml:space="preserve"><value>Browser passwords and bookmarks are not backed up. Sign in to your browser account (Google, Firefox, Microsoft) and turn on sync; they come back when you sign in again after the reinstall.</value></data>
-  <data name="Home_CatalogBadge" xml:space="preserve"><value>Clean install</value></data>
   <data name="Home_CatalogDesc" xml:space="preserve"><value>Pick popular apps like Chrome, Steam, Discord and Spotify from the catalog and install them all at once.</value></data>
   <data name="Home_CatalogTitle" xml:space="preserve"><value>Quick Install</value></data>
   <data name="Home_Checking" xml:space="preserve"><value>Checking…</value></data>
@@ -215,7 +213,6 @@ Do you still want to remove it from the backup?</value></data>
   <data name="Home_InternetOk" xml:space="preserve"><value>Internet connection OK</value></data>
   <data name="Home_LastSummary" xml:space="preserve"><value>Last activity</value></data>
   <data name="Home_NoSummary" xml:space="preserve"><value>Nothing has been done yet.</value></data>
-  <data name="Home_RestoreBadge" xml:space="preserve"><value>AFTER reinstall</value></data>
   <data name="Home_RestoreDesc" xml:space="preserve"><value>Drivers first, then Wi-Fi, apps, saves and finally Windows settings are restored in order.</value></data>
   <data name="Home_RestoreTitle" xml:space="preserve"><value>Restore</value></data>
   <data name="Home_Subtitle" xml:space="preserve"><value>Back up before you reinstall, restore everything from one place afterwards.</value></data>
@@ -660,4 +657,12 @@ Sign in to your browser, activate your licenses and copy your personal files bac
 Already reinstalled → Restore
 Just want to install apps → Quick Install</value></data>
   <data name="Onb_P7_Tip" xml:space="preserve"><value></value></data>
+  <data name="Nav_SectionBefore" xml:space="preserve"><value>BEFORE FORMAT</value></data>
+  <data name="Nav_SectionAfter" xml:space="preserve"><value>AFTER FORMAT</value></data>
+  <data name="Nav_SectionTools" xml:space="preserve"><value>TOOLS</value></data>
+  <data name="Nav_SectionApp" xml:space="preserve"><value>APP</value></data>
+  <data name="Home_BackupCta" xml:space="preserve"><value>Start backup</value></data>
+  <data name="Home_RestoreCta" xml:space="preserve"><value>Start restore</value></data>
+  <data name="Home_StepNote" xml:space="preserve"><value>Keep the backup on a second disk or USB stick. The disk Windows is installed on is wiped during the reinstall.</value></data>
+  <data name="Wel_FormatLine" xml:space="preserve"><value>Windows is reinstalled</value></data>
 </root>

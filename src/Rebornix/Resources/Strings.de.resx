@@ -202,11 +202,9 @@ Trotzdem aus der Sicherung entfernen?</value></data>
   <data name="Home_AdminMissing" xml:space="preserve"><value>KEINE Administratorrechte — Treiber- und WLAN-Funktionen arbeiten nicht</value></data>
   <data name="Home_AdminMissingShort" xml:space="preserve"><value>Kein Admin</value></data>
   <data name="Home_AdminOk" xml:space="preserve"><value>Läuft mit Administratorrechten</value></data>
-  <data name="Home_BackupBadge" xml:space="preserve"><value>VOR der Neuinstallation</value></data>
   <data name="Home_BackupDesc" xml:space="preserve"><value>Treiber, WLAN-Passwörter, App-Liste, Spielstände und Windows-Einstellungen auf einem zweiten Laufwerk speichern.</value></data>
   <data name="Home_BackupTitle" xml:space="preserve"><value>Sichern</value></data>
   <data name="Home_BrowserNote" xml:space="preserve"><value>Browser-Passwörter und Lesezeichen werden nicht gesichert. Melde dich in deinem Browser-Konto (Google, Firefox, Microsoft) an und aktiviere die Synchronisierung; nach der Neuinstallation kommen sie mit der Anmeldung zurück.</value></data>
-  <data name="Home_CatalogBadge" xml:space="preserve"><value>Saubere Installation</value></data>
   <data name="Home_CatalogDesc" xml:space="preserve"><value>Beliebte Apps wie Chrome, Steam, Discord und Spotify aus dem Katalog wählen und alle auf einmal installieren.</value></data>
   <data name="Home_CatalogTitle" xml:space="preserve"><value>Schnellinstallation</value></data>
   <data name="Home_Checking" xml:space="preserve"><value>Wird geprüft…</value></data>
@@ -215,7 +213,6 @@ Trotzdem aus der Sicherung entfernen?</value></data>
   <data name="Home_InternetOk" xml:space="preserve"><value>Internetverbindung OK</value></data>
   <data name="Home_LastSummary" xml:space="preserve"><value>Letzte Aktivität</value></data>
   <data name="Home_NoSummary" xml:space="preserve"><value>Bisher wurde nichts ausgeführt.</value></data>
-  <data name="Home_RestoreBadge" xml:space="preserve"><value>NACH der Neuinstallation</value></data>
   <data name="Home_RestoreDesc" xml:space="preserve"><value>Zuerst Treiber, dann WLAN, Apps, Spielstände und zuletzt Windows-Einstellungen werden der Reihe nach wiederhergestellt.</value></data>
   <data name="Home_RestoreTitle" xml:space="preserve"><value>Wiederherstellen</value></data>
   <data name="Home_Subtitle" xml:space="preserve"><value>Vor der Neuinstallation sichern, danach alles an einem Ort wiederherstellen.</value></data>
@@ -660,4 +657,12 @@ Melde dich im Browser an, aktiviere deine Lizenzen und kopiere deine persönlich
 Bereits neu installiert → Wiederherstellen
 Nur Apps installieren → Schnellinstallation</value></data>
   <data name="Onb_P7_Tip" xml:space="preserve"><value></value></data>
+  <data name="Nav_SectionBefore" xml:space="preserve"><value>VOR DEM NEUAUFSETZEN</value></data>
+  <data name="Nav_SectionAfter" xml:space="preserve"><value>NACH DEM NEUAUFSETZEN</value></data>
+  <data name="Nav_SectionTools" xml:space="preserve"><value>WERKZEUGE</value></data>
+  <data name="Nav_SectionApp" xml:space="preserve"><value>APP</value></data>
+  <data name="Home_BackupCta" xml:space="preserve"><value>Sicherung starten</value></data>
+  <data name="Home_RestoreCta" xml:space="preserve"><value>Wiederherstellung starten</value></data>
+  <data name="Home_StepNote" xml:space="preserve"><value>Bewahre die Sicherung auf einem zweiten Laufwerk oder USB-Stick auf. Das Windows-Laufwerk wird beim Neuaufsetzen gelöscht.</value></data>
+  <data name="Wel_FormatLine" xml:space="preserve"><value>Windows wird neu installiert</value></data>
 </root>

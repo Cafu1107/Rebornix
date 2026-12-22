@@ -15,129 +15,74 @@
         TextOptions.TextFormattingMode="Display" UseLayoutRounding="True">
     <Grid Background="{StaticResource BgBrush}">
         <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="232" />
+            <ColumnDefinition Width="224" />
             <ColumnDefinition Width="*" />
         </Grid.ColumnDefinitions>
 
         <!-- ═══════════ Sol menü ═══════════ -->
-        <Border Background="{StaticResource SidebarBrush}" BorderThickness="0,0,1,0">
-            <Border.BorderBrush>
-                <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
-                    <GradientStop Color="#557B61FF" Offset="0" />
-                    <GradientStop Color="{StaticResource BorderColor}" Offset="0.35" />
-                    <GradientStop Color="{StaticResource BorderColor}" Offset="1" />
-                </LinearGradientBrush>
-            </Border.BorderBrush>
-            <Grid ClipToBounds="True">
-                <!-- Üstte hafif renkli parıltı -->
-                <Ellipse Width="340" Height="300" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="-120,-170,0,0" IsHitTestVisible="False">
-                    <Ellipse.Fill>
-                        <RadialGradientBrush>
-                            <GradientStop Color="{StaticResource SidebarGlowColor}" Offset="0" />
-                            <GradientStop Color="#007B61FF" Offset="1" />
-                        </RadialGradientBrush>
-                    </Ellipse.Fill>
-                </Ellipse>
-
-                <DockPanel Margin="12,18,12,14">
-                    <!-- Logo -->
-                    <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="6,0,0,24">
-                        <Grid Width="42" Height="42">
-                            <Ellipse x:Name="LogoPulse" Width="42" Height="42" RenderTransformOrigin="0.5,0.5" Opacity="0.6">
-                                <Ellipse.Fill>
-                                    <RadialGradientBrush>
-                                        <GradientStop Color="#AA8B5CF6" Offset="0" />
-                                        <GradientStop Color="#008B5CF6" Offset="1" />
-                                    </RadialGradientBrush>
-                                </Ellipse.Fill>
-                                <Ellipse.RenderTransform>
-                                    <ScaleTransform x:Name="LogoPulseScale" ScaleX="1.2" ScaleY="1.2" />
-                                </Ellipse.RenderTransform>
-                            </Ellipse>
-                            <Image Source="{StaticResource LogoImage}" Width="38" Height="38" />
-                        </Grid>
-                        <StackPanel Margin="12,0,0,0" VerticalAlignment="Center">
-                            <TextBlock Text="Rebornix" FontSize="18" FontWeight="Bold" Foreground="{StaticResource AccentGradientH}" />
-                            <TextBlock Text="{h:Loc App_Tagline}" Style="{StaticResource Caption}" />
-                        </StackPanel>
+        <Border Background="{StaticResource SidebarBrush}" BorderBrush="{StaticResource BorderBrush}" BorderThickness="0,0,1,0">
+            <DockPanel Margin="12,20,12,14">
+                <!-- Marka -->
+                <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="8,0,0,22">
+                    <Image Source="{StaticResource LogoImage}" Width="28" Height="28" VerticalAlignment="Center" />
+                    <StackPanel Margin="10,0,0,0" VerticalAlignment="Center">
+                        <TextBlock Text="Rebornix" FontFamily="{StaticResource HeadFont}" FontSize="16" FontWeight="SemiBold" />
+                        <TextBlock Text="{h:Loc App_Tagline}" Style="{StaticResource Caption}" FontSize="11.5" />
                     </StackPanel>
+                </StackPanel>
 
-                    <StackPanel DockPanel.Dock="Bottom" Margin="4,10,4,0">
-                        <!-- Hızlı tema değiştirici + dil seçimi -->
-                        <Grid Margin="0,0,0,10">
-                            <Grid.ColumnDefinitions>
-                                <ColumnDefinition Width="Auto" />
-                                <ColumnDefinition Width="*" />
-                            </Grid.ColumnDefinitions>
-                            <Button Style="{StaticResource IconButton}" Command="{Binding Appearance.ToggleThemeCommand}" Content="{Binding Appearance.ToggleGlyph}"
-                                    ToolTip="{h:Loc Theme_Toggle}" Width="40" Height="36" FontSize="15"
-                                    Background="{StaticResource Surface2Brush}" BorderBrush="{StaticResource BorderBrush}" Foreground="{StaticResource WarningBrush}" />
-                            <ComboBox Grid.Column="1" Margin="8,0,0,0" ItemsSource="{Binding Appearance.Languages}" SelectedItem="{Binding Appearance.SelectedLanguage}"
-                                      DisplayMemberPath="Name" ToolTip="{h:Loc Settings_LanguageTitle}" />
-                        </Grid>
-                        <Border Style="{StaticResource Badge}" Background="{StaticResource WarningSoftBrush}" BorderBrush="#40FBBF24" Margin="0,0,0,8"
-                                Visibility="{Binding IsDryRun, Converter={StaticResource BoolToVis}}">
+                <!-- Alt: durum satırları, tema ve dil -->
+                <StackPanel DockPanel.Dock="Bottom" Margin="4,10,4,0">
+                    <StackPanel Orientation="Horizontal" Margin="4,0,0,6" Visibility="{Binding IsDryRun, Converter={StaticResource BoolToVis}}">
+                        <Ellipse Width="7" Height="7" Fill="{StaticResource WarningBrush}" VerticalAlignment="Center" />
+                        <TextBlock Text="{h:Loc Dry_Chip}" Style="{StaticResource Caption}" Foreground="{StaticResource TextBrush}" Margin="8,0,0,0" />
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="4,0,0,6" Visibility="{Binding IsAdmin, Converter={StaticResource InvBoolToVis}}">
+                        <Ellipse Width="7" Height="7" Fill="{StaticResource DangerBrush}" VerticalAlignment="Center" />
+                        <TextBlock Text="{h:Loc Home_AdminMissingShort}" Style="{StaticResource Caption}" Foreground="{StaticResource TextBrush}" Margin="8,0,0,0" />
+                    </StackPanel>
+                    <Grid Margin="0,8,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Button Style="{StaticResource IconButton}" Command="{Binding Appearance.ToggleThemeCommand}" Content="{Binding Appearance.ToggleGlyph}"
+                                ToolTip="{h:Loc Theme_Toggle}" AutomationProperties.Name="{h:Loc Theme_Toggle}" Width="36" Height="36" FontSize="14"
+                                BorderBrush="{StaticResource BorderBrush}" BorderThickness="1" Foreground="{StaticResource TextBrush}" />
+                        <ComboBox Grid.Column="1" Margin="8,0,0,0" ItemsSource="{Binding Appearance.Languages}" SelectedItem="{Binding Appearance.SelectedLanguage}"
+                                  DisplayMemberPath="Name" ToolTip="{h:Loc Settings_LanguageTitle}" AutomationProperties.Name="{h:Loc Settings_LanguageTitle}" />
+                    </Grid>
+                </StackPanel>
+
+                <!-- Menü: Formattan önce / Formattan sonra / Araçlar / Uygulama -->
+                <ListBox x:Name="NavList" ItemsSource="{Binding NavItems}" SelectedItem="{Binding SelectedNav}" Style="{StaticResource NavList}"
+                         ItemContainerStyle="{StaticResource NavItem}" AutomationProperties.Name="Rebornix">
+                    <ListBox.GroupStyle>
+                        <GroupStyle>
+                            <GroupStyle.HeaderTemplate>
+                                <DataTemplate>
+                                    <TextBlock x:Name="Head" Text="{Binding Name}" Style="{StaticResource Eyebrow}" Margin="12,16,0,6" />
+                                    <DataTemplate.Triggers>
+                                        <DataTrigger Binding="{Binding Name}" Value="{x:Null}">
+                                            <Setter TargetName="Head" Property="Visibility" Value="Collapsed" />
+                                        </DataTrigger>
+                                    </DataTemplate.Triggers>
+                                </DataTemplate>
+                            </GroupStyle.HeaderTemplate>
+                        </GroupStyle>
+                    </ListBox.GroupStyle>
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
                             <StackPanel Orientation="Horizontal">
-                                <TextBlock Text="&#xE7BA;" Style="{StaticResource Icon}" FontSize="11" Foreground="{StaticResource WarningBrush}" Margin="0,0,6,0" />
-                                <TextBlock Text="{h:Loc Dry_Chip}" Style="{StaticResource BadgeText}" Foreground="{StaticResource WarningBrush}" />
+                                <TextBlock Text="{Binding Glyph}" Style="{StaticResource Icon}" FontSize="15" Width="18"
+                                           Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=ListBoxItem}}" />
+                                <TextBlock Text="{Binding Title}" Margin="12,0,0,0" FontSize="13.5" VerticalAlignment="Center"
+                                           Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=ListBoxItem}}" />
                             </StackPanel>
-                        </Border>
-                        <Border Style="{StaticResource Badge}" Background="{StaticResource DangerSoftBrush}" BorderBrush="#40F87171" Margin="0,0,0,8"
-                                Visibility="{Binding IsAdmin, Converter={StaticResource InvBoolToVis}}">
-                            <TextBlock Text="{h:Loc Home_AdminMissingShort}" Style="{StaticResource BadgeText}" Foreground="{StaticResource DangerBrush}" />
-                        </Border>
-                    </StackPanel>
-
-                    <ListBox x:Name="NavList" ItemsSource="{Binding NavItems}" SelectedItem="{Binding SelectedNav}" Style="{StaticResource NavList}"
-                             ItemContainerStyle="{StaticResource NavItem}">
-                        <ListBox.ItemTemplate>
-                            <DataTemplate>
-                                <StackPanel Orientation="Horizontal">
-                                    <!-- Sayfanın kendi rengindeki ikon kutucuğu -->
-                                    <Grid Width="32" Height="32" RenderTransformOrigin="0.5,0.5">
-                                        <Grid.RenderTransform>
-                                            <ScaleTransform x:Name="TileScale" />
-                                        </Grid.RenderTransform>
-                                        <Border CornerRadius="10" Background="{Binding Tint}" />
-                                        <Border x:Name="TileOn" CornerRadius="10" Background="{Binding Gradient}" Opacity="0">
-                                            <Border CornerRadius="10" BorderThickness="0,1,0,0" BorderBrush="#50FFFFFF" />
-                                        </Border>
-                                        <TextBlock x:Name="Glyph" Text="{Binding Glyph}" Style="{StaticResource Icon}" FontSize="15"
-                                                   Foreground="{Binding Accent}" HorizontalAlignment="Center" />
-                                    </Grid>
-                                    <TextBlock Text="{Binding Title}" Margin="12,0,0,0" FontSize="14" VerticalAlignment="Center"
-                                               Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=ListBoxItem}}" />
-                                </StackPanel>
-                                <DataTemplate.Triggers>
-                                    <DataTrigger Binding="{Binding IsSelected, RelativeSource={RelativeSource AncestorType=ListBoxItem}}" Value="True">
-                                        <Setter TargetName="Glyph" Property="Foreground" Value="White" />
-                                        <DataTrigger.EnterActions>
-                                            <BeginStoryboard>
-                                                <Storyboard>
-                                                    <DoubleAnimation Storyboard.TargetName="TileOn" Storyboard.TargetProperty="Opacity" To="1" Duration="0:0:0.25" />
-                                                    <DoubleAnimation Storyboard.TargetName="TileScale" Storyboard.TargetProperty="ScaleX" From="0.8" To="1" Duration="0:0:0.45">
-                                                        <DoubleAnimation.EasingFunction><BackEase EasingMode="EaseOut" Amplitude="0.8" /></DoubleAnimation.EasingFunction>
-                                                    </DoubleAnimation>
-                                                    <DoubleAnimation Storyboard.TargetName="TileScale" Storyboard.TargetProperty="ScaleY" From="0.8" To="1" Duration="0:0:0.45">
-                                                        <DoubleAnimation.EasingFunction><BackEase EasingMode="EaseOut" Amplitude="0.8" /></DoubleAnimation.EasingFunction>
-                                                    </DoubleAnimation>
-                                                </Storyboard>
-                                            </BeginStoryboard>
-                                        </DataTrigger.EnterActions>
-                                        <DataTrigger.ExitActions>
-                                            <BeginStoryboard>
-                                                <Storyboard>
-                                                    <DoubleAnimation Storyboard.TargetName="TileOn" Storyboard.TargetProperty="Opacity" To="0" Duration="0:0:0.2" />
-                                                </Storyboard>
-                                            </BeginStoryboard>
-                                        </DataTrigger.ExitActions>
-                                    </DataTrigger>
-                                </DataTemplate.Triggers>
-                            </DataTemplate>
-                        </ListBox.ItemTemplate>
-                    </ListBox>
-                </DockPanel>
-            </Grid>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </DockPanel>
         </Border>
 
         <!-- ═══════════ İçerik + alt panel ═══════════ -->
@@ -155,8 +100,8 @@
                     <EventTrigger RoutedEvent="Binding.TargetUpdated">
                         <BeginStoryboard>
                             <Storyboard>
-                                <DoubleAnimation Storyboard.TargetProperty="Opacity" From="0" To="1" Duration="0:0:0.25" />
-                                <DoubleAnimation Storyboard.TargetName="PageShift" Storyboard.TargetProperty="Y" From="14" To="0" Duration="0:0:0.28">
+                                <DoubleAnimation Storyboard.TargetProperty="Opacity" From="0" To="1" Duration="0:0:0.15" />
+                                <DoubleAnimation Storyboard.TargetName="PageShift" Storyboard.TargetProperty="Y" From="6" To="0" Duration="0:0:0.18">
                                     <DoubleAnimation.EasingFunction>
                                         <CubicEase EasingMode="EaseOut" />
                                     </DoubleAnimation.EasingFunction>

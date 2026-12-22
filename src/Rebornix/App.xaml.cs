@@ -51,8 +51,11 @@ public partial class App : Application
         var s = _services.Settings.Current;
         s.Language = Loc.Normalize(s.Language);
         s.Theme = ThemeManager.Normalize(s.Theme);
-        Loc.Apply(_langOverride ?? s.Language);
-        ThemeManager.Apply(_themeOverride ?? s.Theme);
+        // Geçersiz kılmalar yalnızca bellekte uygulanır; dil/tema kutuları da doğru değeri göstersin.
+        if (_langOverride is not null) s.Language = Loc.Normalize(_langOverride);
+        if (_themeOverride is not null) s.Theme = ThemeManager.Normalize(_themeOverride);
+        Loc.Apply(s.Language);
+        ThemeManager.Apply(s.Theme);
 
         Log.Info(Loc.F("App_Started", typeof(App).Assembly.GetName().Version?.ToString(3), AppPaths.BaseDir));
         if (!Elevation.IsAdmin) Log.Warn(Loc.Get("Home_AdminMissing"));

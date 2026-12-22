@@ -194,11 +194,9 @@ Yine de yedekten çıkarmak istiyor musun?</value></data>
   <data name="Home_AdminMissing" xml:space="preserve"><value>Yönetici yetkisi YOK — sürücü ve Wi-Fi işlemleri çalışmaz</value></data>
   <data name="Home_AdminMissingShort" xml:space="preserve"><value>Yönetici değil</value></data>
   <data name="Home_AdminOk" xml:space="preserve"><value>Yönetici yetkisiyle çalışıyor</value></data>
-  <data name="Home_BackupBadge" xml:space="preserve"><value>Format ÖNCESİ</value></data>
   <data name="Home_BackupDesc" xml:space="preserve"><value>Sürücüler, Wi-Fi şifreleri, uygulama listesi, oyun kayıtları ve Windows ayarlarını ikinci diske kaydet.</value></data>
   <data name="Home_BackupTitle" xml:space="preserve"><value>Yedekle</value></data>
   <data name="Home_BrowserNote" xml:space="preserve"><value>Tarayıcı şifreleri ve yer imleri yedeklenmez. Bunlar için tarayıcında hesabına (Google, Firefox, Microsoft) giriş yaparak senkronizasyonu aç; format sonrası tekrar giriş yapınca geri gelir.</value></data>
-  <data name="Home_CatalogBadge" xml:space="preserve"><value>Temiz kurulum</value></data>
   <data name="Home_CatalogDesc" xml:space="preserve"><value>Chrome, Steam, Discord, Spotify gibi popüler uygulamaları katalogdan seç ve toplu kur.</value></data>
   <data name="Home_CatalogTitle" xml:space="preserve"><value>Hızlı Kurulum</value></data>
   <data name="Home_Checking" xml:space="preserve"><value>Kontrol ediliyor…</value></data>
@@ -207,7 +205,6 @@ Yine de yedekten çıkarmak istiyor musun?</value></data>
   <data name="Home_InternetOk" xml:space="preserve"><value>İnternet bağlantısı var</value></data>
   <data name="Home_LastSummary" xml:space="preserve"><value>Son işlem özeti</value></data>
   <data name="Home_NoSummary" xml:space="preserve"><value>Henüz bir işlem yapılmadı.</value></data>
-  <data name="Home_RestoreBadge" xml:space="preserve"><value>Format SONRASI</value></data>
   <data name="Home_RestoreDesc" xml:space="preserve"><value>Önce sürücüler, sonra Wi-Fi, uygulamalar, save&apos;ler ve en son Windows ayarları sırayla geri yüklenir.</value></data>
   <data name="Home_RestoreTitle" xml:space="preserve"><value>Geri Yükle</value></data>
   <data name="Home_Subtitle" xml:space="preserve"><value>Format öncesi yedekle, format sonrası tek yerden geri yükle.</value></data>
@@ -660,4 +657,12 @@ Sadece uygulama kuracaksan → Hızlı Kurulum</value></data>
   <data name="Wifi_BadHeader" xml:space="preserve"><value>Yedek başlığı geçersiz.</value></data>
   <data name="Wifi_EmptyContent" xml:space="preserve"><value>Yedek içeriği boş veya okunamıyor.</value></data>
   <data name="Wel_Language" xml:space="preserve"><value>Dil</value></data>
+  <data name="Nav_SectionBefore" xml:space="preserve"><value>FORMATTAN ÖNCE</value></data>
+  <data name="Nav_SectionAfter" xml:space="preserve"><value>FORMATTAN SONRA</value></data>
+  <data name="Nav_SectionTools" xml:space="preserve"><value>ARAÇLAR</value></data>
+  <data name="Nav_SectionApp" xml:space="preserve"><value>UYGULAMA</value></data>
+  <data name="Home_BackupCta" xml:space="preserve"><value>Yedeklemeye başla</value></data>
+  <data name="Home_RestoreCta" xml:space="preserve"><value>Geri yüklemeye başla</value></data>
+  <data name="Home_StepNote" xml:space="preserve"><value>Yedeği ikinci bir diskte veya USB bellekte tut. Format sırasında Windows&apos;un kurulu olduğu disk silinir.</value></data>
+  <data name="Wel_FormatLine" xml:space="preserve"><value>Format atılır, Windows yeniden kurulur</value></data>
 </root>
