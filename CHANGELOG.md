@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to Rebornix are listed here. Older versions are described on the [Releases](https://github.com/Cafu1107/Rebornix/releases) page.
+All notable changes to Rebornix are listed here. Older versions are described on the [Releases](https://github.com/cankaragoz11/Rebornix/releases) page.
 
 ## [Unreleased]
 
@@ -20,5 +20,5 @@ All notable changes to Rebornix are listed here. Older versions are described on
 ### Maintenance
 - Dependabot keeps NuGet packages and GitHub Actions up to date.
 
-[Unreleased]: https://github.com/Cafu1107/Rebornix/compare/v1.5.0...HEAD
-[1.5.0]: https://github.com/Cafu1107/Rebornix/compare/v1.4.0...v1.5.0
+[Unreleased]: https://github.com/cankaragoz11/Rebornix/compare/v1.5.0...HEAD
+[1.5.0]: https://github.com/cankaragoz11/Rebornix/compare/v1.4.0...v1.5.0
