@@ -4,6 +4,8 @@ All notable changes to Rebornix are listed here. Older versions are described on
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-23
+
 ### Changed
 - New interface: calm warm-gray surfaces with a single accent color, no gradients, glows or floating animations.
 - The sidebar is grouped into "Before reinstall", "After reinstall", "Tools" and "App" with single-color icons.
@@ -18,4 +20,5 @@ All notable changes to Rebornix are listed here. Older versions are described on
 ### Maintenance
 - Dependabot keeps NuGet packages and GitHub Actions up to date.
 
-[Unreleased]: https://github.com/Cafu1107/Rebornix/compare/v1.4.0...HEAD
+[Unreleased]: https://github.com/Cafu1107/Rebornix/compare/v1.5.0...HEAD
+[1.5.0]: https://github.com/Cafu1107/Rebornix/compare/v1.4.0...v1.5.0

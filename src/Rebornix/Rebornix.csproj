@@ -11,7 +11,7 @@
     <AssemblyName>Rebornix</AssemblyName>
     <ApplicationIcon>Assets\Rebornix.ico</ApplicationIcon>
     <ApplicationManifest>app.manifest</ApplicationManifest>
-    <Version>1.4.0</Version>
+    <Version>1.5.0</Version>
     <Product>Rebornix</Product>
     <Description>Back up before reinstalling Windows, restore everything afterwards, and bulk-install apps</Description>
     <!-- Default UI language is English (Strings.resx); Turkish and German ship as satellite resources -->
